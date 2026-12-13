@@ -179,7 +179,7 @@ This project demonstrates the integration of geospatial data, environmental vari
 The resulting maps and model visualisation provide a spatial perspective on SOC distribution, predicted values and residual patterns.
 
 **Project Theme:** Digital Soil Mapping and Environmental Modelling  
-**Geographical Focus:** Oyo State, Nigeria  
+**Geographical Location:** Oyo State, Nigeria  
 **Geospatial Platform:** Google Earth Engine  
 **Modelling Approach:** Random Forest
 
