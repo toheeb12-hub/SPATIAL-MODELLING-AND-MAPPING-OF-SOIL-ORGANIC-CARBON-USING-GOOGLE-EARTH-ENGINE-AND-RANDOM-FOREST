@@ -108,7 +108,7 @@ The mapped SOC classes include:
 - 10–15: High
 - Greater than 15: Very High
 
-(maps/Oyo_Random_Forest.jpg)
+<img width="3179" height="2245" alt="Oyo Random Forest" src="https://github.com/user-attachments/assets/0a3f68a7-d7b8-448c-b922-5a6490212b72" />
 
 *Figure 1. Soil Organic Carbon distribution, Random Forest residual SOC and Random Forest predicted SOC maps of Oyo State, Nigeria.*
 
@@ -120,8 +120,8 @@ The following maps illustrate two environmental variables included in the projec
 
 - Annual rainfall distribution.
 - Digital Elevation Model (DEM).
+<img width="2245" height="1587" alt="Oyo Random Forest 2" src="https://github.com/user-attachments/assets/72261a8d-f646-4159-bb2f-1eab9b7f8fc6" />
 
-(maps/Environmental_Variables.jpg)
 
 *Figure 2. Spatial distribution of annual rainfall and elevation across Oyo State, Nigeria.*
 
@@ -131,7 +131,8 @@ The observed-versus-predicted SOC scatter plot provides a visual comparison betw
 
 The fitted trendline illustrates the relationship between the two sets of values and provides an additional visual output for examining model behaviour.
 
-(maps/Observed_vs_Predicted_SOC.png)
+<img width="1326" height="575" alt="ee-chart" src="https://github.com/user-attachments/assets/3fc23120-8281-423c-9ee0-73f081631863" />
+
 
 *Figure 3. Observed-versus-predicted Soil Organic Carbon scatter plot for the Random Forest model.*
 
